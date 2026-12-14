@@ -13,24 +13,25 @@
 ![Express](https://img.shields.io/badge/Express-v4.18.2-000000?style=for-the-badge&logo=express)
 ![Vite](https://img.shields.io/badge/Vite-v7.x-646CFF?style=for-the-badge&logo=vite)
 
-[Aplicação](https://cuidarmais.vercel.app) · [API](https://cuidarmais-backend-production.up.railway.app) · [Funcionalidades](#-funcionalidades-principais) · [Como Rodar](#-como-rodar)
+[Capturas de tela](#-capturas-de-tela) · [Funcionalidades](#-funcionalidades-principais) · [Como Rodar](#-como-rodar)
 
 </div>
 
 ---
 
-## 🌐 Ambiente Publicado
+## 🎓 Sobre o projeto
 
-| Serviço | URL |
-|---|---|
-| Frontend | https://cuidarmais.vercel.app |
-| API REST | https://cuidarmais-backend-production.up.railway.app/api |
-| Healthcheck | https://cuidarmais-backend-production.up.railway.app/health |
-| GraphQL | https://cuidarmais-backend-production.up.railway.app/graphql |
+O CuidarMais nasceu como **trabalho de faculdade**, desenvolvido em grupo para a disciplina de Sistemas de Informação. A ideia é resolver um problema real de Campina Grande: famílias que precisam de uma casa de apoio (para idosos, dependentes químicos, saúde mental ou vulnerabilidade social) muitas vezes não sabem onde procurar nem como comparar as opções.
 
-### Credenciais de teste público
+A plataforma conecta **famílias**, **gestores de casas de apoio** e um **administrador**, cada um com seu painel:
 
-Use estas contas na [tela de login](https://cuidarmais.vercel.app/login):
+- a família encontra casas no mapa, recebe recomendações pelo perfil do assistido, envia candidaturas e agenda visitas;
+- o gestor cadastra a casa, controla as vagas e responde candidaturas e visitas;
+- o admin acompanha as estatísticas e convida novos gestores por e-mail.
+
+### Contas de teste
+
+Depois de rodar o projeto localmente (veja [Como Rodar](#-como-rodar)), o comando `npm run seed:demo` cria estas três contas:
 
 | Perfil | Email | Senha | Estado inicial |
 |---|---|---|---|
@@ -38,9 +39,25 @@ Use estas contas na [tela de login](https://cuidarmais.vercel.app/login):
 | Gestor | `roberto.almeida@cuidarmais.com` | `CuidarMais@2026` | Administra a Casa Esperança Campina Grande |
 | Admin | `admin@cuidarmais.com` | `CuidarMais@2026` | Somente leitura |
 
-A conta admin pública não pode gerar ou excluir convites. Códigos e emails de convites também são mascarados para evitar exposição de dados reais.
+> Essas credenciais são só para ambiente de teste. Os dados são fictícios e não representam pessoas reais.
 
-> Essas credenciais são exclusivas do ambiente de teste público. Os dados são realistas para validação acadêmica, mas não devem representar pessoas privadas reais.
+---
+
+## 📸 Capturas de tela
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/landing.jpg" alt="Página inicial do CuidarMais"><br><sub><b>Página inicial</b> — apresentação da plataforma e busca de casas</sub></td>
+    <td width="50%"><img src="docs/screenshots/familia-casas.png" alt="Lista de casas no painel da família"><br><sub><b>Painel da família</b> — casas de apoio com filtro por perfil atendido, vagas e serviços</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/familia-candidaturas.png" alt="Candidaturas no painel da família"><br><sub><b>Candidaturas</b> — a família acompanha o status e a resposta do gestor</sub></td>
+    <td width="50%"><img src="docs/screenshots/gestor-candidaturas.png" alt="Painel do gestor com candidatura pendente"><br><sub><b>Painel do gestor</b> — candidaturas e visitas pendentes, com aceitar ou recusar</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/admin-painel.png" alt="Painel administrativo"><br><sub><b>Painel admin</b> — estatísticas do sistema e convites para novos gestores (conta de teste em modo somente leitura)</sub></td>
+  </tr>
+</table>
 
 ---
 
